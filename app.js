@@ -17,7 +17,7 @@ const PROJECTS = {
       ['When', '2026'],
       ['Stack', 'Tauri 2 · Rust · React 19 · TypeScript · whisper.cpp (whisper-rs) · SQLite'],
       ['Platforms', 'macOS 11+ (Intel &amp; Apple Silicon) and Windows 10/11. Builds are unsigned for now.'],
-      ['Links', '<a href="https://github.com/INDAR-Beurre/voxforge" target="_blank" rel="noopener">github.com/INDAR-Beurre/voxforge ↗</a> · <a href="https://github.com/INDAR-Beurre/voxforge/releases/latest" target="_blank" rel="noopener">Releases ↗</a>'],
+      ['Links', '<a href="https://github.com/xBeurre/voxforge" target="_blank" rel="noopener">github.com/xBeurre/voxforge ↗</a> · <a href="https://github.com/xBeurre/voxforge/releases/latest" target="_blank" rel="noopener">Releases ↗</a>'],
     ],
     figure: {
       kind: 'image',
@@ -43,8 +43,8 @@ const PROJECTS = {
     ],
     took: 'VoxForge was my first real test of shipping a native app on two operating systems: microphone and accessibility permissions, installers, unsigned-build warnings, and the unglamorous work of making text appear inside someone else’s window. It also taught me that “privacy-first” is a design constraint rather than a feature checkbox — every feature had to work without a server.',
     links: [
-      ['View on GitHub', 'https://github.com/INDAR-Beurre/voxforge'],
-      ['Releases', 'https://github.com/INDAR-Beurre/voxforge/releases/latest'],
+      ['View on GitHub', 'https://github.com/xBeurre/voxforge'],
+      ['Releases', 'https://github.com/xBeurre/voxforge/releases/latest'],
     ],
   },
 
@@ -57,7 +57,7 @@ const PROJECTS = {
       ['When', '2026'],
       ['Stack', 'Rust · GTK 3 · WebKitGTK 4.1 · libsoup 3 · SQLite'],
       ['Release', 'v1.1.0 — public AppImage (needs glibc 2.44+) and source builds for older distributions'],
-      ['Links', '<a href="https://github.com/INDAR-Beurre/Rill" target="_blank" rel="noopener">github.com/INDAR-Beurre/Rill ↗</a> · <a href="https://github.com/INDAR-Beurre/Rill/releases/tag/v1.1.0" target="_blank" rel="noopener">v1.1.0 release ↗</a>'],
+      ['Links', '<a href="https://github.com/xBeurre/Rill" target="_blank" rel="noopener">github.com/xBeurre/Rill ↗</a> · <a href="https://github.com/xBeurre/Rill/releases/tag/v1.1.0" target="_blank" rel="noopener">v1.1.0 release ↗</a>'],
     ],
     figure: {
       kind: 'image',
@@ -83,8 +83,8 @@ const PROJECTS = {
     ],
     took: 'Rill taught me how much of a browser is restraint — deciding what not to ship. It is also where I learned to measure before claiming: the repository documents its memory methodology and its caveats, including that the published v1.1.0 AppImage needs glibc 2.44+ while source builds cover older distributions. Saying that plainly is part of the work.',
     links: [
-      ['View on GitHub', 'https://github.com/INDAR-Beurre/Rill'],
-      ['v1.1.0 release', 'https://github.com/INDAR-Beurre/Rill/releases/tag/v1.1.0'],
+      ['View on GitHub', 'https://github.com/xBeurre/Rill'],
+      ['v1.1.0 release', 'https://github.com/xBeurre/Rill/releases/tag/v1.1.0'],
     ],
   },
 
@@ -97,7 +97,7 @@ const PROJECTS = {
       ['When', '2026'],
       ['Stack', 'Rust · Wayland (wlr-layer-shell) · D-Bus · optional CLI helpers'],
       ['Target', 'MangoWM 0.18.3, where it is built and tested'],
-      ['Links', '<a href="https://github.com/INDAR-Beurre/dynamite-island" target="_blank" rel="noopener">github.com/INDAR-Beurre/dynamite-island ↗</a>'],
+      ['Links', '<a href="https://github.com/xBeurre/dynamite-island" target="_blank" rel="noopener">github.com/xBeurre/dynamite-island ↗</a>'],
     ],
     figure: {
       kind: 'image',
@@ -123,7 +123,7 @@ const PROJECTS = {
       'A compact monochrome GTK 4 settings app with a live pill preview, plus a session-lock hook for Hyprlock / PAM.',
     ],
     took: 'Dynamite Island is where I learned to respect a platform: layer-shell surfaces, D-Bus, per-monitor scaling, and a strict spacing grid so every panel feels like the same object. Measuring memory honestly, on a named display configuration, mattered more to me than a rounded claim.',
-    links: [['View on GitHub', 'https://github.com/INDAR-Beurre/dynamite-island']],
+    links: [['View on GitHub', 'https://github.com/xBeurre/dynamite-island']],
   },
 
   beurre: {
@@ -135,7 +135,7 @@ const PROJECTS = {
       ['When', '2026'],
       ['Stack', 'TypeScript · Bun · OpenAI-compatible relay gateway'],
       ['Licence', 'MIT'],
-      ['Links', '<a href="https://github.com/INDAR-Beurre/beurre" target="_blank" rel="noopener">github.com/INDAR-Beurre/beurre ↗</a>'],
+      ['Links', '<a href="https://github.com/xBeurre/beurre" target="_blank" rel="noopener">github.com/xBeurre/beurre ↗</a>'],
     ],
     figure: {
       kind: 'term',
@@ -161,10 +161,10 @@ const PROJECTS = {
       'Turbo Boost (/boost): flagship reasoning models, automatic detection of the project’s test command, and up to three bounded self-correction turns when tests fail.',
       'A “Butter Melt” compactor that condenses earlier turns while keeping file-change logs and test results in context.',
       'Lifecycle hooks (shell commands at prompt and tool events; a pre-tool hook can block a call), named subagents and model personas, and slash commands for git history, reviews and blames.',
-      'Installs with one line, or runs instantly via bunx github:INDAR-Beurre/beurre.',
+      'Installs with one line, or runs instantly via bunx github:xBeurre/beurre.',
     ],
     took: 'Beurre is where I learned how much of a good CLI is state management: keeping a streaming model turn, a keypress loop and a redrawing terminal from stepping on each other. The 878-test suite exists because a harness that edits other people’s code has to be predictable first and clever second.',
-    links: [['View on GitHub', 'https://github.com/INDAR-Beurre/beurre']],
+    links: [['View on GitHub', 'https://github.com/xBeurre/beurre']],
   },
 
   modelbench: {
@@ -176,7 +176,7 @@ const PROJECTS = {
       ['When', '2026'],
       ['Stack', 'Next.js 14 (App Router) · TypeScript · Tailwind CSS · OpenAI Node SDK · GitHub REST API'],
       ['Judge providers', 'Groq and xAI Grok, behind server-only API routes'],
-      ['Links', '<a href="https://github.com/INDAR-Beurre/modelbench" target="_blank" rel="noopener">github.com/INDAR-Beurre/modelbench ↗</a>'],
+      ['Links', '<a href="https://github.com/xBeurre/modelbench" target="_blank" rel="noopener">github.com/xBeurre/modelbench ↗</a>'],
     ],
     figure: {
       kind: 'pipeline',
@@ -204,7 +204,7 @@ const PROJECTS = {
       'A connection-test action so you can confirm your keys before uploading anything.',
     ],
     took: 'ModelBench pushed me to think about trust in two directions at once: keeping API keys and prompts on the server, and making an automated judge feel fair by hiding which model made which project. It was also a good lesson in designing around a single strict JSON contract — once the judge output parsed reliably, everything else became easy.',
-    links: [['View on GitHub', 'https://github.com/INDAR-Beurre/modelbench']],
+    links: [['View on GitHub', 'https://github.com/xBeurre/modelbench']],
   },
 
   facts: {

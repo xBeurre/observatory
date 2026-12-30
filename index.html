@@ -5,8 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Alexandre Galke — The Curiosity Observatory</title>
   <meta name="description" content="Alexandre Galke, 17, from Maintal near Frankfurt. Privacy-first software in Rust and TypeScript, plus one mind-blowing science Short every day.">
+  <meta name="author" content="Alexandre Galke">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <meta name="theme-color" content="#0A1014">
   <link rel="canonical" href="https://xbeurre.github.io/observatory/">
+  <link rel="alternate" type="text/markdown" href="https://xbeurre.github.io/observatory/index.html.md" title="Markdown version">
+  <link rel="alternate" type="text/plain" href="https://xbeurre.github.io/observatory/llms.txt" title="LLMs directory">
+  <link rel="describedby" type="text/plain" href="https://xbeurre.github.io/observatory/llms.txt">
+  <link rel="sitemap" type="application/xml" href="https://xbeurre.github.io/observatory/sitemap.xml">
+  <link rel="me" href="https://github.com/xBeurre">
+  <link rel="me" href="https://www.youtube.com/@MindBlownFactDaily">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Alexandre Galke — The Curiosity Observatory">
   <meta property="og:description" content="Six specimens in orbit: VoxForge, Rill, Dynamite Island, Beurre, ModelBench and MindBlown Facts.">
@@ -20,17 +28,53 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Alexandre Galke",
-    "url": "https://xbeurre.github.io/observatory/",
-    "jobTitle": ["Student", "Developer", "Creator"],
-    "description": "17-year-old student in Maintal, Germany. Builds privacy-first native apps and AI developer tooling, and publishes the daily science channel MindBlown Facts.",
-    "address": { "@type": "PostalAddress", "addressLocality": "Maintal", "addressCountry": "DE" },
-    "sameAs": [
-      "https://github.com/xBeurre",
-      "https://www.youtube.com/@MindBlownFactDaily"
-    ],
-    "knowsLanguage": ["fr", "de", "en", "ru"]
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://xbeurre.github.io/observatory/#website",
+        "url": "https://xbeurre.github.io/observatory/",
+        "name": "The Curiosity Observatory — Alexandre Galke",
+        "inLanguage": "en",
+        "description": "Interactive Three.js 3D portfolio featuring six specimens in orbit: VoxForge, Rill, Dynamite Island, Beurre, ModelBench, and MindBlown Facts."
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://xbeurre.github.io/observatory/#profilepage",
+        "url": "https://xbeurre.github.io/observatory/",
+        "isPartOf": { "@id": "https://xbeurre.github.io/observatory/#website" },
+        "mainEntity": { "@id": "https://xbeurre.github.io/observatory/#person" },
+        "dateModified": "2026-12-30"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://xbeurre.github.io/observatory/#person",
+        "name": "Alexandre Galke",
+        "alternateName": "xBeurre",
+        "url": "https://xbeurre.github.io/observatory/",
+        "jobTitle": ["Student", "Developer", "Creator"],
+        "description": "17-year-old student in Maintal, Germany. Builds privacy-first native apps and AI developer tooling, and publishes the daily science channel MindBlown Facts.",
+        "address": { "@type": "PostalAddress", "addressLocality": "Maintal", "addressCountry": "DE" },
+        "sameAs": [
+          "https://xbeurre.github.io/",
+          "https://github.com/xBeurre",
+          "https://www.youtube.com/@MindBlownFactDaily"
+        ],
+        "knowsLanguage": ["fr", "de", "en", "ru"]
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://xbeurre.github.io/observatory/#specimens",
+        "name": "Six specimens in orbit",
+        "itemListElement": [
+          { "@type": "SoftwareApplication", "position": 1, "name": "VoxForge", "url": "https://github.com/xBeurre/voxforge", "operatingSystem": "macOS, Windows", "programmingLanguage": ["Rust", "TypeScript"] },
+          { "@type": "SoftwareApplication", "position": 2, "name": "Rill", "url": "https://xbeurre.github.io/Rill/", "codeRepository": "https://github.com/xBeurre/Rill", "operatingSystem": "Linux", "programmingLanguage": "Rust" },
+          { "@type": "SoftwareApplication", "position": 3, "name": "Dynamite Island", "url": "https://github.com/xBeurre/dynamite-island", "operatingSystem": "Linux (MangoWM)", "programmingLanguage": "Rust" },
+          { "@type": "SoftwareApplication", "position": 4, "name": "Beurre", "url": "https://github.com/xBeurre/beurre", "programmingLanguage": "TypeScript" },
+          { "@type": "WebApplication", "position": 5, "name": "ModelBench", "url": "https://github.com/xBeurre/modelbench", "programmingLanguage": "TypeScript" },
+          { "@type": "CreativeWorkSeries", "position": 6, "name": "MindBlown Facts", "url": "https://www.youtube.com/@MindBlownFactDaily" }
+        ]
+      }
+    ]
   }
   </script>
 </head>

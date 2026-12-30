@@ -1,0 +1,29 @@
+# Alexandre Galke — The Curiosity Observatory
+
+Base URL: https://xbeurre.github.io/observatory/
+
+> Interactive Three.js 3D portfolio of Alexandre Galke (Maintal, Germany) showcasing six orbital specimens: VoxForge, Rill, Dynamite Island, Beurre, ModelBench, and MindBlown Facts.
+
+### About
+- **Author**: Alexandre Galke ([xBeurre on GitHub](https://github.com/xBeurre), [Main Site](https://xbeurre.github.io/))
+- **Location**: Maintal, Germany (near Frankfurt)
+- **Roles**: Student (Terminale, Maths & NSI), Developer, Creator
+- **Languages**: French, German, English, basic Russian
+- **Privacy**: Hand-built with locally bundled Three.js — no templates, no trackers, no cookies.
+
+## Machine-Readable Endpoints
+- [Full Case Files Dossier (llms-full.txt)](https://xbeurre.github.io/observatory/llms-full.txt): Complete text of all six interactive case files (normally opened via JavaScript dialogs in the 3D scene) in one clean Markdown document.
+- [Page Markdown Mirror](https://xbeurre.github.io/observatory/index.html.md): Structured Markdown summary of The Curiosity Observatory and its six specimens.
+- [XML Sitemap](https://xbeurre.github.io/observatory/sitemap.xml): Sitemap for this portfolio site.
+- [Author Root llms.txt](https://xbeurre.github.io/llms.txt): Root discovery index across all `xbeurre.github.io` pages and projects.
+
+## Six Specimens in Orbit
+- [VoxForge](https://github.com/xBeurre/voxforge): Local push-to-talk dictation for macOS 11+ and Windows 10/11 (~12 MB Tauri 2 + Rust + React 19 + `whisper.cpp` binary, 8 auto-detected languages, SQLite history).
+- [Rill](https://github.com/xBeurre/Rill): Native Linux web browser (v1.1.0) built with Rust, GTK 3, and WebKitGTK 4.1; 15,775 EasyList + EasyPrivacy rules, vertical/top tabs, Spaces, zero Chromium/Electron. ([Website](https://xbeurre.github.io/Rill/))
+- [Dynamite Island](https://github.com/xBeurre/dynamite-island): Pure Rust + `wlr-layer-shell` Dynamic Island for MangoWM 0.18.3 (~36.39 MB peak RSS, 8 panel views, D-Bus notifications, display scaler, dictation pill).
+- [Beurre](https://github.com/xBeurre/beurre): Fast (<15 ms cold start on Bun) TypeScript terminal agentic coding harness with mid-turn interactive steering, live reasoning telemetry, `/boost`, and 50+ model relay gateway integration.
+- [ModelBench](https://github.com/xBeurre/modelbench): Next.js 14 App Router hub to upload LLM-generated web projects, host them on GitHub, blind-score them 1–10 with Groq or xAI Grok judges, and rank models by prompt.
+- [MindBlown Facts](https://www.youtube.com/@MindBlownFactDaily): Daily vertical science and psychology YouTube Shorts covering space, the body, and the brain (60+ Shorts published daily since 9 November 2026).
+
+## Optional
+- [Main Developer Landing Page](https://xbeurre.github.io/): Minimal personal homepage listing additional Android and Linux projects (including Hörraum, ColorOS 17 for Gboard, Prism, ForgeRoom, and qwen-bridge).

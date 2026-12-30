@@ -1,0 +1,98 @@
+# Alexandre Galke — The Curiosity Observatory (Full Case Files)
+
+Canonical URL: https://xbeurre.github.io/observatory/
+Main Site: https://xbeurre.github.io/
+GitHub: https://github.com/xBeurre
+YouTube: https://www.youtube.com/@MindBlownFactDaily
+
+> Alexandre Galke, 17, from Maintal near Frankfurt (Terminale, Maths & NSI). Builds privacy-first software in Rust and TypeScript, and publishes one mind-blowing science Short every day.
+
+This file exposes the complete text of all six interactive case files that are rendered dynamically in the Three.js Observatory interface.
+
+---
+
+## Specimen 1: VoxForge (Desktop app)
+
+> Hold a key, speak, release. Text lands in whatever app has focus — transcribed by Whisper on your own machine.
+
+- **Role**: Design, Rust backend, React interface, packaging (2026)
+- **Stack**: Tauri 2, Rust, React 19, TypeScript, `whisper.cpp` (`whisper-rs`), SQLite
+- **Platforms**: macOS 11+ (Intel & Apple Silicon) and Windows 10/11 (builds are currently unsigned)
+- **Key Metrics**: ~12 MB Tauri binary (no Electron runtime), 100% local transcription, 8 languages auto-detected by Whisper
+- **Links**: https://github.com/xBeurre/voxforge | https://github.com/xBeurre/voxforge/releases/latest
+- **Overview**: Push-to-talk dictation app (`Ctrl+Shift+S`, or `fn` on macOS). Audio is captured via `cpal`, transcribed locally via `whisper-rs`, post-processed for punctuation/capitalisation/filler words with a custom technical/camelCase dictionary, and injected into any focused app via clipboard and simulated keystrokes with per-app profiles. Features a non-focus-stealing floating waveform pill, searchable local SQLite history, local WPM/duration stats, and a plain-language privacy centre.
+
+---
+
+## Specimen 2: Rill (Desktop app)
+
+> A small, quiet, native browser for Linux — Rust, GTK 3 and WebKitGTK. No Chromium, no Electron, no account prompt.
+
+- **Role**: Design, Rust / GTK engineering, packaging (2026)
+- **Stack**: Rust, GTK 3, WebKitGTK 4.1, `libsoup 3`, SQLite
+- **Release**: v1.1.0 — public AppImage (requires glibc 2.44+) and source builds for older distributions
+- **Key Metrics**: v1.1.0 release, 15,775 compiled EasyList + EasyPrivacy rules, 0 bytes of Chromium or Electron
+- **Links**: https://xbeurre.github.io/Rill/ | https://github.com/xBeurre/Rill | https://github.com/xBeurre/Rill/releases/tag/v1.1.0
+- **Overview**: Native Linux browser with two exclusive tab layouts (top strip or vertical sidebar via `Ctrl+S`), pinned sites, named Spaces, in-tab first-run setup, `Ctrl+L` omnibox, Reading Mode, link Peek previews, ephemeral private tabs, per-site permissions, native content blocker + element hiding, 10-minute idle tab sleep, bookmark/history importer from six browsers, and local XDG SQLite storage.
+
+---
+
+## Specimen 3: Dynamite Island (Wayland panel)
+
+> A Dynamic Island for the MangoWM Wayland compositor, written in pure Rust: one binary, a rounded black pill, and panels that morph out of it.
+
+- **Role**: Design, Rust, Wayland layer-shell integration, motion (2026)
+- **Stack**: Rust, Wayland (`wlr-layer-shell`), D-Bus, optional CLI helpers (`nmcli`, `wpctl`, `playerctl`, `cliphist`, `mmsg`), compact monochrome GTK 4 settings app
+- **Target**: MangoWM 0.18.3
+- **Key Metrics**: 36.39 MB measured peak RSS across eight panel transitions, 1 Rust binary (no GTK, Qt, or QML in the island)
+- **Links**: https://github.com/xBeurre/dynamite-island
+- **Overview**: Replaces the MangoWM top bar with a smart black pill showing live clock, workspaces on the left, and tray icons on the right. Expands into control centre (Wi-Fi, Bluetooth, brightness, volume, notification preview, power, display scaler with 15-second auto-revert), music, calendar, clipboard, wallpapers, themes, app launcher, power/lock (Hyprlock/PAM hook), and hold-to-speak dictation. Mirrors `org.freedesktop.Notifications` over D-Bus without replacing the system daemon.
+
+---
+
+## Specimen 4: Beurre (Developer tool)
+
+> An agentic coding harness for the terminal: buttery-smooth, steerable mid-turn, with live reasoning telemetry and a multi-model relay gateway.
+
+- **Role**: Design, TypeScript runtime, relay integration, test suite (2026)
+- **Stack**: TypeScript, Bun, OpenAI-compatible relay gateway
+- **License**: MIT
+- **Key Metrics**: 878 tests passing, <15 ms cold start on Bun, 50+ models discoverable live through `/v1/models`
+- **Links**: https://github.com/xBeurre/beurre | https://relay-gw.pages.dev
+- **Overview**: Terminal coding agent whose pinned steering bar stays responsive while models think or execute tools (`Esc` cancels, `Enter` steers mid-turn, `Shift+Tab` changes effort). Includes a sliding reasoning drawer with tokens/sec telemetry, inline unified diffs with ANSI clamping, Turbo Boost (`/boost`) bounded self-correcting test loops, and context compaction.
+
+---
+
+## Specimen 5: ModelBench (Web application)
+
+> Upload generated web projects, host them on GitHub, let a blind LLM judge score them, and compare every model on the same prompt.
+
+- **Role**: Design, Next.js app, judging engine, GitHub deployer (2026)
+- **Stack**: Next.js 14 (App Router), TypeScript, Tailwind CSS, OpenAI Node SDK, GitHub REST API
+- **Judge Providers**: Groq and xAI Grok behind server-only API routes
+- **Key Metrics**: 1–10 blind score across design, code quality, and feature completeness; server-only deploy and judge routes keeping keys out of browser bundles
+- **Links**: https://github.com/xBeurre/modelbench
+- **Overview**: Accepts single HTML files or full Vite/Next.js project trees, pushes them via `POST /api/deploy`, runs a strict JSON-schema blind judge (`lib/judge.ts`) via a provider-agnostic LLM client (`lib/llm.ts`), and displays prompt-grouped model leaderboards.
+
+---
+
+## Specimen 6: MindBlown Facts (YouTube channel)
+
+> One mind-blowing science fact a day, written for a vertical screen. Sixty Shorts published since 9 November 2026.
+
+- **Role**: Research, scripting, voice/edit, publishing (daily since 9 November 2026)
+- **Format**: YouTube Shorts — one fact per episode
+- **Topics**: Space, the human body, and the brain
+- **Links**: https://www.youtube.com/@MindBlownFactDaily
+- **Sample Uploads**:
+  - *The Coldest Place Known Is Colder Than Space Itself* (2 Dec 2026): https://www.youtube.com/shorts/TUfE_1kytkM
+  - *The Galaxy Has Not Finished One Year Since Humans Appeared* (4 Dec 2026): https://www.youtube.com/shorts/YjSRYqpYlFI
+  - *One Insult Can Outweigh Ten Compliments* (7 Dec 2026): https://www.youtube.com/shorts/o8pmQEAEb4A
+
+---
+
+## Contact
+
+- GitHub: https://github.com/xBeurre
+- YouTube: https://www.youtube.com/@MindBlownFactDaily
+- Author Root `llms.txt`: https://xbeurre.github.io/llms.txt
